@@ -3,7 +3,7 @@ const groups = {
   ['Kebutuhan fisik',['Saya mendapatkan fasilitas kerja yang memadai dari perusahaan.','Saya merasa kondisi fisik tempat kerja nyaman untuk bekerja.','Saya mendapatkan waktu istirahat yang cukup saat bekerja.']],
   ['Kebutuhan rasa aman dan keselamatan',['Saya merasa aman saat bekerja di lingkungan perusahaan ini.','Saya merasa tenang karena perusahaan peduli pada keselamatan kerja.']],
   ['Kebutuhan sosial',['Saya sering diajak berdiskusi atau kerja sama dalam tim.','Saya memiliki rekan kerja yang membantu ketika saya butuh bantuan.','Saya mendapat dukungan moral dari rekan kerja saat kesulitan.']],
-  ['Kebutuhan akan penghargaan',['Atasan saya memberikan apresiasi atas pencapaian saya.','Saya menerima bonus/insetif atas hasil kerja saya.']]
+  ['Kebutuhan akan penghargaan',['Atasan saya memberikan apresiasi atas pencapaian dan kinerja saya.','Saya memperoleh reward dari instansi ketika berhasil mencapai target kerja yang telah ditetapkan.']]
  ],
  discipline:[
   ['Kehadiran kerja',['Saya selalu datang tepat waktu ke tempat kerja.','Saya jarang mengambil cuti tanpa alasan penting.']],
