@@ -6,6 +6,13 @@
   <title>Kuesioner Penelitian | BPS Provinsi Banten</title><link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <div class="entry-loader" id="entryLoader" role="status" aria-live="polite">
+    <div class="loader-brand"><span class="loader-mark">KP</span><span>Kuesioner <b>Penelitian</b></span></div>
+    <div class="loader-spinner" aria-hidden="true"><span></span><span></span><span></span></div>
+    <h1>Menyiapkan kuesioner</h1>
+    <p>Sebentar ya, kami sedang menyiapkan halaman untuk Anda.</p>
+    <div class="loader-progress"><span></span></div>
+  </div>
   <header class="topbar"><a class="brand" href="/" aria-label="Kuesioner Penelitian"><span class="brand-mark">KP</span><span>Kuesioner<br><b>Penelitian</b></span></a><span class="step-label" id="stepLabel">Tahap 1 dari 5</span></header>
   <nav class="progress-wrap" aria-label="Progres pengisian"><ol class="progress-steps" id="progressSteps"><li class="active"><span>1</span><small>Identitas</small></li><li><span>2</span><small>Motivasi</small></li><li><span>3</span><small>Disiplin</small></li><li><span>4</span><small>Kinerja</small></li><li><span>5</span><small>Selesai</small></li></ol><div class="progress-track"><div class="progress-fill" id="progressFill"></div></div></nav>
   <main class="shell">
@@ -25,7 +32,14 @@
       <section class="page" data-page="3"><div class="section-banner"><img src="assets/performance.svg" alt="Ilustrasi kinerja dan produktivitas"><div><span class="eyebrow">VARIABEL Y</span><h3>Kinerja Pegawai</h3><p>Pilih satu jawaban untuk setiap pernyataan.</p></div></div><div class="scale-legend"><span>Skala jawaban</span><div class="scale-mini"><b>STS</b><b>TS</b><b>N</b><b>S</b><b>SS</b></div></div><div id="performanceQuestions"></div><div class="consent">Dengan mengirim jawaban, Anda menyatakan telah mengisi kuesioner sesuai kondisi dan pengalaman sebenarnya.</div></section>
       <div class="nav-actions"><button type="button" class="btn btn-quiet" id="backBtn" hidden>← Kembali</button><span class="nav-spacer"></span><button type="button" class="btn btn-primary" id="nextBtn">Lanjutkan →</button><button type="submit" class="btn btn-primary" id="submitBtn" hidden>Kirim Jawaban ✓</button></div>
     </form>
-    <section class="screen-success" id="successPage" hidden><img src="assets/celebration.svg" alt="Ilustrasi perayaan penyelesaian kuesioner"><span class="eyebrow">PENGISIAN SELESAI</span><h2>Terima kasih!</h2><p>Terima kasih telah berpartisipasi dalam penelitian ini. Jawaban Anda telah berhasil disimpan dan sangat berarti bagi penelitian kami.</p></section>
+    <section class="screen-success" id="successPage" hidden aria-labelledby="successTitle">
+      <div class="success-spark spark-one" aria-hidden="true">✦</div><div class="success-spark spark-two" aria-hidden="true">✧</div><div class="success-spark spark-three" aria-hidden="true">✦</div>
+      <div class="success-check" aria-hidden="true"><span>✓</span></div>
+      <img src="assets/celebration.svg" alt="Ilustrasi perayaan penyelesaian kuesioner">
+      <span class="eyebrow">PENGISIAN SELESAI</span><h2 id="successTitle">Terima kasih!</h2>
+      <p>Jawaban Anda berhasil disimpan. Terima kasih telah meluangkan waktu dan berpartisipasi dalam penelitian ini. Kontribusi Anda sangat berarti.</p>
+      <span class="success-footnote">Partisipasi Anda membantu penelitian ini menjadi lebih bermakna.</span>
+    </section>
     <footer><span>© Kuesioner Penelitian</span><span>Pengaruh Motivasi Kerja dan Disiplin Kerja terhadap Kinerja Pegawai</span></footer>
   </main>
   <dialog id="draftDialog" class="modal"><div class="modal-content"><span class="eyebrow">DRAFT DITEMUKAN</span><h2>Pengisian sebelumnya tersedia</h2><p>Perangkat ini memiliki jawaban sementara yang belum dikirim. Pilih apakah ingin melanjutkan atau memulai pengisian baru.</p><div class="modal-actions"><button type="button" class="btn btn-primary" id="resumeDraft">Lanjutkan Pengisian</button><button type="button" class="btn btn-quiet" id="newDraft">Mulai Pengisian Baru</button></div></div></dialog>
