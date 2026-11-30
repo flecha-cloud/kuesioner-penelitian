@@ -1,4 +1,3 @@
-
 name = "kuesioner-penelitian"
 main = "src/index.js"
 compatibility_date = "2026-11-25"
@@ -11,4 +10,4 @@ binding = "ASSETS"
 [[d1_databases]]
 binding = "DB"
 database_name = "kuesioner-db"
-database_id = "6d66dce7-af94-4543-912b-2acd10cbfd78"
+database_id = "3d0f7738-c371-4001-9bfe-45f08031680c"
