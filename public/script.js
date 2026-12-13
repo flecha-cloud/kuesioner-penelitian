@@ -9,11 +9,11 @@ const groups = {
     ['Kebutuhan Aktualisasi Diri (Self-Actualization Needs)',['Pekerjaan yang saya lakukan memberikan kesempatan bagi saya untuk mengembangkan potensi diri.','Saya dapat menunjukkan kemampuan terbaik saya dalam menyelesaikan target pekerjaan yang diberikan instansi.']]
   ],
   discipline: [
-    ['Tingkat Kehadiran',['Saya datang ke tempat kerja tepat waktu.','Saya melaksanakan pekerjaan atas kesadaran diri saya sendiri']],
-    ['Kepatuhan terhadap Peraturan',['Saya memahami bahwa kedisiplinan diperlukan untuk menjaga kelancaran kegiatan kerja di instansi.','Saya mematuhi ketentuan jam kerja dan tata tertib yang berlaku di instansi.']],
+    ['Tingkat Kehadiran',['Saya datang ke tempat kerja tepat waktu.','Saya berada di tempat kerja selama jam kerja sesuai dengan ketentuan yang berlaku.']],
+    ['Kepatuhan terhadap Peraturan',['Saya mengikuti peraturan kerja yang berlaku di BPS Provinsi Banten.','Saya mematuhi ketentuan jam kerja dan tata tertib yang berlaku di instansi.']],
     ['Prosedur Kerja',['Saya mengerjakan tugas sesuai dengan petunjuk yang diberikan oleh atasan.','Saya melaksanakan pekerjaan sesuai dengan prosedur kerja yang telah ditetapkan.']],
     ['Tanggung Jawab',['Saya menyelesaikan tugas yang diberikan kepada saya.','Saya tetap menyelesaikan tugas meskipun tidak diingatkan oleh atasan.']],
-    ['Kesadaran Kerja',['Saya bersikap sopan kepada atasan dan rekan kerja.','Saya menggunakan fasilitas kantor sesuai dengan peruntukannya.']]
+    ['Kesadaran Kerja',['Saya melaksanakan pekerjaan atas kesadaran diri saya sendiri','Saya memahami bahwa kedisiplinan diperlukan untuk menjaga kelancaran kegiatan kerja di instansi.']]
   ],
   performance: [
     ['Kualitas Kerja',['Saya menyelesaikan pekerjaan dengan teliti sehingga hasilnya sesuai harapan.','Saya memeriksa kembali hasil pekerjaan sebelum menyerahkannya.']],
